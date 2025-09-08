@@ -1,0 +1,251 @@
+raw_comp_writers_text,CLEAN_TEXT,Rule-Based_prediction,Rule-Based_correct,NER-Based_prediction,NER-Based_correct,LLM-Based_prediction,LLM-Based_correct
+Jordan Riley/Adam Argyle/Martin Brammer,Jordan Riley/Adam Argyle/Martin Brammer,Jordan Riley/Adam Argyle/Martin Brammer,True,Jordan Riley/Adam Argyle/Martin Brammer,True,Jordan Riley/Adam Argyle/Martin Brammer,True
+Martin Hygård,Martin Hygård,Martin Hygård,True,Martin Hygård,True,Martin Hygård,True
+Jesse Robinson/Greg Phillips/Kishaun Bailey/Kai Asa Savon Wright,Jesse Robinson/Greg Phillips/Kishaun Bailey/Kai Asa Savon Wright,Jesse Robinson/Greg Phillips/Kishaun Bailey/Kai Asa Savon Wright,True,Jesse Robinson/Greg Phillips/Kishaun Bailey/Kai Asa Savon Wright,True,Jesse Robinson/Greg Phillips/Kishaun Bailey/Kai Asa Savon Wright,True
+Mendel Brikman,,Mendel Brikman,False,Mendel Brikman,False,Mendel Brikman,False
+Alvin Lee,Alvin Lee,Alvin Lee,True,Alvin Lee,True,Alvin Lee,True
+Haddag Samir/MusicAlligator,Haddag Samir,Haddag Samir,True,Haddag Samir,True,Haddag Samir,True
+Mefi Morales,Mefi Morales,Mefi Morales,True,Mefi Morales,True,Mefi Morales,True
+Christopher Franke,Christopher Franke,Christopher Franke,True,Christopher Franke,True,Christopher Franke,True
+UNKNOWN WRITER (999990),,,True,,True,,True
+Shashank Katkar,Shashank Katkar,Shashank Katkar,True,Shashank Katkar,True,Shashank Katkar,True
+L. Chandler/John Hammond,L. Chandler/John Hammond,L. Chandler/John Hammond,True,L. Chandler/John Hammond,True,L. Chandler/John Hammond,True
+Itsjaygocrazy/Jordan Ancrum,Itsjaygocrazy/Jordan Ancrum,Itsjaygocrazy/Jordan Ancrum,True,Itsjaygocrazy/Jordan Ancrum,True,Itsjaygocrazy/Jordan Ancrum,True
+Ferhan C/Aaron Tyler/Blue Stamp Music,Ferhan C/Aaron Tyler,Ferhan C/Aaron Tyler,True,Ferhan C/Aaron Tyler,True,Ferhan C/Aaron Tyler,True
+Mike Kalambay,Mike Kalambay,Mike Kalambay,True,Mike Kalambay,True,Mike Kalambay,True
+Rikard Sjöblom,Rikard Sjöblom,Rikard Sjöblom,True,Rikard Sjöblom,True,Rikard Sjöblom,True
+Junior Francisco,Junior Francisco,Junior Francisco,True,Junior Francisco,True,Junior Francisco,True
+PHUC TRUONG,PHUC TRUONG,PHUC TRUONG,True,PHUC TRUONG,True,PHUC TRUONG,True
+Slatt Zy,Slatt Zy,Slatt Zy,True,Slatt Zy,True,Slatt Zy,True
+Bằng Giang/Tú Nhi,Bằng Giang/Tú Nhi,Bằng Giang/Tú Nhi,True,Bằng Giang/Tú Nhi,True,Bằng Giang/Tú Nhi,True
+Paul Hardcastle/Kim Fuller,Paul Hardcastle/Kim Fuller,Paul Hardcastle/Kim Fuller,True,Paul Hardcastle/Kim Fuller,True,Paul Hardcastle/Kim Fuller,True
+Ivan Torrent,Ivan Torrent,Ivan Torrent,True,Ivan Torrent,True,Ivan Torrent,True
+An Stepper,An Stepper,An Stepper,True,An Stepper,True,An Stepper,True
+NS (PERF BY KALI),NS (PERF BY KALI),,False,KALI,False,,False
+José Afonso/Luís de Andrade,José Afonso/Luís de Andrade,José Afonso/Luís de Andrade,True,José Afonso/Luís de Andrade,True,José Afonso/Luís de Andrade,True
+Lavel Jackson & Demarcus Ford,Lavel Jackson/Demarcus Ford,Lavel Jackson/Demarcus Ford,True,Lavel Jackson/Demarcus Ford,True,Lavel Jackson/Demarcus Ford,True
+fo man,,,True,fo man,False,fo man,False
+Wilhelm Hellweg/Ludwig van Beethoven,Wilhelm Hellweg/Ludwig van Beethoven,Wilhelm Hellweg/Ludwig van Beethoven,True,Wilhelm Hellweg/Ludwig van Beethoven,True,Wilhelm Hellweg/Ludwig van Beethoven,True
+Traditional,,,True,,True,,True
+#unknown#,,,True,,True,,True
+Christian Michelle Felix Felix,Christian Michelle Felix Felix,Christian Michelle Felix Felix,True,Michelle Felix Felix/Christian Michelle Felix Felix,False,Christian Michelle Felix Felix,True
+Eric Andersen,Eric Andersen,Eric Andersen,True,Eric Andersen,True,Eric Andersen,True
+Efrem Jamaar Blackwell,Efrem Jamaar Blackwell,Efrem Jamaar Blackwell,True,Efrem Jamaar Blackwell,True,Efrem Jamaar Blackwell,True
+ZAIKS/Mariusz Duda/District 6 Music Publishing Ltd,Mariusz Duda,Mariusz Duda,True,Mariusz Duda,True,Mariusz Duda,True
+Ludwig van Beethoven,Ludwig van Beethoven,Ludwig van Beethoven,True,Ludwig van Beethoven,True,Ludwig van Beethoven,True
+Nguyễn Nhất Huy,Nguyễn Nhất Huy,Nguyễn Nhất Huy,True,Nguyễn Nhất Huy,True,Nguyễn Nhất Huy,True
+Hayden Buck Jones,Hayden Buck Jones,Hayden Buck Jones,True,Hayden Buck Jones,True,Hayden Buck Jones,True
+Alexey Abrosimov,Alexey Abrosimov,Alexey Abrosimov,True,Alexey Abrosimov,True,Alexey Abrosimov,True
+Bhai Gurbachan Singh Ji Sri Ganganagar Wale,Bhai Gurbachan Singh Ji Sri Ganganagar Wale,Bhai Gurbachan Singh Ji Sri Ganganagar Wale,True,Gurbachan Singh Ji Sri Ganganagar Wale/Sri Ganganagar Wale/Singh Ji/Bhai Gurbachan,False,Bhai Gurbachan Singh Ji Sri Ganganagar Wale,True
+"Rundown Spaz,Rundown Choppaboy",Rundown Spaz/Rundown Choppaboy,"Rundown Spaz,Rundown Choppaboy",False,Rundown Spaz/Rundown Choppaboy,True,Rundown Spaz/Rundown Choppaboy,True
+Michael Hansen/James Lewis/Felix Rutherford/Robbie Jay,Michael Hansen/James Lewis/Felix Rutherford/Robbie Jay,Michael Hansen/James Lewis/Felix Rutherford/Robbie Jay,True,Michael Hansen/James Lewis/Felix Rutherford/Robbie Jay,True,Michael Hansen/James Lewis/Felix Rutherford/Robbie Jay,True
+Antonio Short & Alexander Thai,Antonio Short/Alexander Thai,Antonio Short/Alexander Thai,True,Antonio Short/Alexander Thai,True,Antonio Short/Alexander Thai,True
+Patra Nicolas/Colombier Emmanuel/Bausson Matthieu/LeFloch Fabien,Patra Nicolas/Colombier Emmanuel/Bausson Matthieu/LeFloch Fabien,Patra Nicolas/Colombier Emmanuel/Bausson Matthieu/LeFloch Fabien,True,Patra Nicolas/Colombier Emmanuel/Bausson Matthieu/LeFloch Fabien,True,Patra Nicolas/Colombier Emmanuel/Bausson Matthieu/LeFloch Fabien,True
+O.Nesterov,O.Nesterov,O.Nesterov,True,O. Nesterov,False,O.Nesterov,True
+Mozzy,Mozzy,Mozzy,True,Mozzy,True,Mozzy,True
+DJ PALEMBANG/Copyright Control,DJ PALEMBANG,DJ PALEMBANG,True,DJ PALEMBANG,True,DJ PALEMBANG,True
+Angel Graciano,Angel Graciano,Angel Graciano,True,Angel Graciano,True,Angel Graciano,True
+AARON D SPRINKLE,,AARON D SPRINKLE,False,AARON D SPRINKLE,False,AARON D SPRINKLE,False
+Danny Kortchmar,Danny Kortchmar,Danny Kortchmar,True,Danny Kortchmar,True,Danny Kortchmar,True
+Johann Sebastian Bach,Johann Sebastian Bach,Johann Sebastian Bach,True,Johann Sebastian Bach,True,Johann Sebastian Bach,True
+Dev Kohli/Anu Malik,Dev Kohli/Anu Malik,Dev Kohli/Anu Malik,True,Dev Kohli/Anu Malik,True,Dev Kohli/Anu Malik,True
+Donovan Edjuan Jarrett,Donovan Edjuan Jarrett,Donovan Edjuan Jarrett,True,Donovan Edjuan/Donovan Edjuan Jarrett/Jarrett,False,Donovan Edjuan Jarrett,True
+Copyright Control/Paulo Jorge Moreno,Paulo Jorge Moreno,Paulo Jorge Moreno,True,Paulo Jorge Moreno,True,Paulo Jorge Moreno,True
+"Day & Murray (Bowles, Gaudet, Middleton & Shanahan)",Day/Murray/Bowles/Gaudet/Middleton/Shanahan,Day,False,Day/Murray/Gaudet/Middleton/Bowles/Shanahan/Shan,False,Day/Murray/Bowles/Gaudet/Middleton/Shanahan,True
+Horace Watt,Horace Watt,Horace Watt,True,Horace Watt,True,Horace Watt,True
+Ivan Konstantinovich Shabashov/Dmitry Aleksandrovich Lystsov,Ivan Konstantinovich Shabashov/Dmitry Aleksandrovich Lystsov,Ivan Konstantinovich Shabashov/Dmitry Aleksandrovich Lystsov,True,Ivan Konstantinovich Shabashov/Dmitry Aleksandrovich Lystsov,True,Ivan Konstantinovich Shabashov/Dmitry Aleksandrovich Lystsov,True
+Joseph Haydn,Joseph Haydn,Joseph Haydn,True,Joseph Haydn,True,Joseph Haydn,True
+BOOSEY & HAWKES,BOOSEY/HAWKES,BOOSEY/HAWKES,True,BOOSEY/HAWKES,True,BOOSEY/HAWKES,True
+Willie Taylor,Willie Taylor,Willie Taylor,True,Willie Taylor,True,Willie Taylor,True
+Khúc Lan,Khúc Lan,Khúc Lan,True,Khúc Lan,True,Khúc Lan,True
+Dhibu Ninan Thomas,Dhibu Ninan Thomas,Dhibu Ninan Thomas,True,Dhibu Ninan Thomas,True,Dhibu Ninan Thomas,True
+Lil Durk,Lil Durk,Lil Durk,True,Lil Durk,True,Lil Durk,True
+"Debbie Moore,Bill Anderson,Skip Ewing",Debbie Moore/Bill Anderson/Skip Ewing,"Debbie Moore,Bill Anderson,Skip Ewing",False,Debbie Moore/Bill Anderson/Skip Ewing,True,"Bill Anderson,Skip Ewing Debbie Moore",False
+Tomaso Albinoni,Tomaso Albinoni,Tomaso Albinoni,True,Tomaso Albinoni,True,Tomaso Albinoni,True
+Adam Pék/Cory James/Various Artists/Copyright Control (PRS)/Nick Sinna,Various Artists/Nick Sinna,Adam Pék/Cory James/Various Artists/Nick Sinna,False,Adam Pe/##k/Adam Pék/Cory James/Various Artists/Nick Sinna,False,Adam Pék/Cory James/Various Artists/Nick Sinna,False
+Mehdi Benjelloun & Sonia Ben Ammar,Mehdi Benjelloun/Sonia Ben Ammar,Mehdi Benjelloun/Sonia Ben Ammar,True,Mehdi Benjelloun/Sonia Ben Ammar,True,Mehdi Benjelloun/Sonia Ben Ammar,True
+Akshay Roy,Akshay Roy,Akshay Roy,True,Akshay Roy,True,Akshay Roy,True
+Aleksandr Alekseevich Osipov,,Aleksandr Alekseevich Osipov,False,Aleksandr Alekseevich/Aleksandr Alekseevich Osipov,False,Aleksandr Alekseevich Osipov,False
+Sam Geiser,Sam Geiser,Sam Geiser,True,Sam Geiser,True,Sam Geiser,True
+"SUBZEROSWIZ,Yeat",SUBZEROSWIZ/Yeat,,False,,False,Yeat SUBZEROSWIZ,False
+渡辺徹/森月キャス,,渡辺徹/森月キャス,False,渡辺徹/森月キャス,False,渡辺徹/森月キャス,False
+Ray Davies,Ray Davies,Ray Davies,True,Ray Davies,True,Ray Davies,True
+Yuvanshankar Raja & Ramajogayya Sastry,Yuvanshankar Raja/Ramajogayya Sastry,Yuvanshankar Raja/Ramajogayya Sastry,True,Yuvanshankar Raja/Ramajogayya Sastry,True,Yuvanshankar Raja/Ramajogayya Sastry,True
+Auditory Music,Auditory Music,,False,,False,,False
+AHN TAI/FRICK SVEEN LOUISE/MINATOZAKI SANA,AHN/TAI/FRICK/SVEEN/LOUISE/MINATOZAKI/SANA,AHN TAI/FRICK SVEEN LOUISE/MINATOZAKI SANA,False,AHN TAI/FRICK SVEEN LOUISE/MINATOZAKI SANA,False,AHN TAI/FRICK SVEEN LOUISE/MINATOZAKI SANA,False
+J.P Chaluleau/Gerard Bavoux/J.P Virgil,J.P Chaluleau/Gerard Bavoux/J.P Virgil,Gerard Bavoux,False,J.P Chaluleau/P Chaluleau/Gerard Bavoux/P Virgil/J.P Virgil,False,J.P Chaluleau/Gerard Bavoux/J.P Virgil,True
+"<Unknown>/Wright, Justyce Kaseem",Wright/Justyce Kaseem,Justyce Kaseem Wright,False,Justyce Kaseem/Wright,False,<Unknown>/Justyce Kaseem Wright,False
+高瀬愛虹/Devin Kinoshita,,高瀬愛虹/Devin Kinoshita,False,高瀬愛虹/Devin Kinoshita,False,高瀬愛虹/Devin Kinoshita,False
+Sameer/Nadeem-Shravan,Nadeem-Shravan,Sameer,False,Sameer/Nadeem - S/Nadeem-Shravan,False,Sameer/Nadeem-Shravan,False
+Zeke N Moon,Zeke N Moon,Zeke N Moon,True,Zeke N Moon,True,Zeke N Moon,True
+GO TO THE BEDS/Kenta Matsukuma,GO TO THE BEDS/Kenta Matsukuma,GO TO THE BEDS/Kenta Matsukuma,True,GO TO THE BEDS/Kenta Matsukuma,True,GO TO THE BEDS/Kenta Matsukuma,True
+Johnny Ainschough/Alexandre Allix/Samuel Alalade,Johnny Ainschough/Alexandre Allix/Samuel Alalade,Johnny Ainschough/Alexandre Allix/Samuel Alalade,True,Johnny Ainschough/Alexandre Allix/Samuel Alalade,True,Johnny Ainschough/Alexandre Allix/Samuel Alalade,True
+Dorian Guerra,Dorian Guerra,Dorian Guerra,True,Dorian Guerra,True,Dorian Guerra,True
+BMI,,,True,,True,,True
+Leandro Baron Utria,Leandro Baron Utria,Leandro Baron Utria,True,Leandro/Utria/Leandro Baron Utria,False,Leandro Baron Utria,True
+Pete Townshend,Pete Townshend,Pete Townshend,True,Pete Townshend,True,Pete Townshend,True
+"King Von,Tee Grizzley,Chopsquad DJ,DJ Bandz",King Von/Tee Grizzley/Chopsquad DJ/DJ Bandz,"King Von,Tee Grizzley,Chopsquad DJ,DJ Bandz",False,Bandz/Tee Grizzley/King Von/Tee Grizzle,False,"Tee Grizzley,Chopsquad DJ,DJ Bandz King Von",False
+John Lennon/Paul McCartney,John Lennon/Paul McCartney,John Lennon/Paul McCartney,True,John Lennon/Paul McCartney,True,John Lennon/Paul McCartney,True
+Aaron Taylor/Charles Robinson,Aaron Taylor/Charles Robinson,Aaron Taylor/Charles Robinson,True,Aaron Taylor/Charles Robinson,True,Aaron Taylor/Charles Robinson,True
+"Raymon Marines, Jesus Raul Ortega Jr & Albert Marines",,"Raymon Marines, Jesus Raul Ortega Jr/Albert Marines",False,Raymon Marines/Jesus Raul Ortega Jr/Albert Marines,False,Jesus Raul Ortega Jr Raymon Marines/Albert Marines,False
+Benjamin Timothy Duncan & Nathanael Paul Duncan,Benjamin Timothy Duncan/Nathanael Paul Duncan,Benjamin Timothy Duncan/Nathanael Paul Duncan,True,Benjamin Timothy Duncan/Nathanael Paul Duncan,True,Benjamin Timothy Duncan/Nathanael Paul Duncan,True
+Jeff Moise Right,,Jeff Moise Right,False,Jeff Moise Right/Jeff Moise,False,Jeff Moise Right,False
+Pablo Milanés,Pablo Milanés,Pablo Milanés,True,Pablo Milanés,True,Pablo Milanés,True
+Tiê/Rita Wainer/André Whoong/Adriano Cintra/Giuseppe Anastasi/Érico Theobaldo,Tiê/Rita Wainer/André Whoong/Adriano Cintra/Giuseppe Anastasi/Érico Theobaldo,Tiê/Rita Wainer/André Whoong/Adriano Cintra/Giuseppe Anastasi/Érico Theobaldo,True,Tiê/Rita Wainer/André Whoong/Adriano Cintra/Giuseppe Anastasi/Érico Theobaldo,True,Tiê/Rita Wainer/André Whoong/Adriano Cintra/Giuseppe Anastasi/Érico Theobaldo,True
+Helena Hauff,Helena Hauff,Helena Hauff,True,Helena Hauff,True,Helena Hauff,True
+Akhenaton/A Day A Dream,Akhenaton,Akhenaton/A Day A Dream,False,Akhenaton/A Day A Dream,False,Akhenaton,True
+Bryan Wells/Ron Miller,Bryan Wells/Ron Miller,Bryan Wells/Ron Miller,True,Bryan Wells/Ron Miller,True,Bryan Wells/Ron Miller,True
+Max Cameron Concors,Max Cameron Concors,Max Cameron Concors,True,Max Cameron Concors,True,Max Cameron Concors,True
+Christopher Walter Mackenzie/John Andrew Poirier/William Leslie Farrant/Anand Vimal Greenwell/Neil James Cooke-Dallin/Robert Piers Henwood/Michelle Leus,Christopher Walter Mackenzie/John Andrew Poirier/William Leslie Farrant/Anand Vimal Greenwell/Neil James Cooke-Dallin/Robert Piers Henwood/Michelle Leus,Christopher Walter Mackenzie/John Andrew Poirier/William Leslie Farrant/Anand Vimal Greenwell/Neil James Cooke-Dallin/Robert Piers Henwood/Michelle Leus,True,Christopher Walter Mackenzie/John Andrew Poirier/William Leslie Farrant/Anand Vimal Greenwell/Neil James Cooke-Dallin/Dallin/Neil James Cooke/Robert Piers Henwood/Michelle Leus,False,Christopher Walter Mackenzie/John Andrew Poirier/William Leslie Farrant/Anand Vimal Greenwell/Neil James Cooke-Dallin/Robert Piers Henwood/Michelle Leus,True
+Jung Sik Kong,Jung Sik Kong,Jung Sik Kong,True,Jung Sik Kong,True,Jung Sik Kong,True
+Michael Hoenig,Michael Hoenig,Michael Hoenig,True,Michael Hoenig,True,Michael Hoenig,True
+0,,,True,,True,,True
+Darren Malic Carr,Darren Malic Carr,Darren Malic Carr,True,Darren Malic Carr,True,Darren Malic Carr,True
+BOSTROM FREDRIK HAKAN/OBERG ANDREAS GUSTAV ERIK/ZERO YVES & ADAMS,ZERO YVES & ADAMS,BOSTROM FREDRIK HAKAN/OBERG ANDREAS GUSTAV ERIK/ZERO YVES/ADAMS,False,FREDRIK HAKAN/ANDREAS GUSTAV ERIK/ZERO YVES/ADAMS,False,BOSTROM FREDRIK HAKAN/OBERG ANDREAS GUSTAV ERIK/ZERO YVES/ADAMS,False
+Jan Peter Aaberg/Ronny Aake Johansson,Jan Peter Aaberg/Ronny Aake Johansson,Jan Peter Aaberg/Ronny Aake Johansson,True,Jan Peter Aaberg/Ronny Aake Johansson,True,Jan Peter Aaberg/Ronny Aake Johansson,True
+Sinch/Jamie Stem,Sinch/Jamie Stem,Sinch/Jamie Stem,True,Jamie Stem,False,Jamie Stem,False
+Ruedi Rymann/Copyright Control,Ruedi Rymann,Ruedi Rymann,True,Ruedi Rymann,True,Ruedi Rymann,True
+Revan,Revan,Revan,True,Revan,True,Revan,True
+Hadaiyah Bey/Copyright Control,Hadaiyah Bey,Hadaiyah Bey,True,Hadaiyah Bey,True,Hadaiyah Bey,True
+MCSB Team/Copyright Control,MCSB Team,MCSB Team,True,MCSB Team,True,MCSB Team,True
+Baps Swaminarayan Sanstha,Baps Swaminarayan Sanstha,Baps Swaminarayan Sanstha,True,Baps Swaminarayan Sanstha,True,Baps Swaminarayan Sanstha,True
+zts,zts,zts,True,zts,True,zts,True
+Ken/혁/IVeR/RAVI,Ken/RAVI,Ken/IVeR/RAVI,False,Ken/IVeR/RAVI,False,Ken/RAVI,True
+Liam Barcelo,Liam Barcelo,Liam Barcelo,True,Liam Barcelo,True,Liam Barcelo,True
+Dennis Waakop Reijers/Tijs Verwest/Dave Parkinson/Dino Lenny,Dennis Waakop Reijers/Tijs Verwest/Dave Parkinson/Dino Lenny,Dennis Waakop Reijers/Tijs Verwest/Dave Parkinson/Dino Lenny,True,Dennis Waakop Reijers/Tijs Verwest/Dave Parkinson/Dino Lenny,True,Dennis Waakop Reijers/Tijs Verwest/Dave Parkinson/Dino Lenny,True
+Martin Landsky/Ed. Starbug/Rückbank,Martin Landsky/Ed. Starbug/Rückbank,Martin Landsky/Rückbank,False,Martin Landsky/Starbug/Rückbank,False,Martin Landsky/Ed. Starbug/Rückbank,True
+Irma Pany,Irma Pany,Irma Pany,True,Irma Pany,True,Irma Pany,True
+Miyuki Oka/Kenji Miyashita,Miyuki Oka/Kenji Miyashita,Miyuki Oka/Kenji Miyashita,True,Miyuki Oka/Kenji Miyashita,True,Miyuki Oka/Kenji Miyashita,True
+Pixouu/Abdou Gambetta/Copyright Control,Pixouu/Abdou Gambetta,Pixouu/Abdou Gambetta,True,Pixouu/Abdou Gambetta,True,Pixouu/Abdou Gambetta,True
+Dai Matsuda,Dai Matsuda,Dai Matsuda,True,Dai Matsuda,True,Dai Matsuda,True
+João Só/Ricardo Ferreira,João Só/Ricardo Ferreira,João Só/Ricardo Ferreira,True,João Só/Ricardo Ferreira,True,João Só/Ricardo Ferreira,True
+Söz: Sezen Cumhur Önal,Söz: Sezen Cumhur Önal,Söz: Sezen Cumhur Önal,True,Sezen Cumhur Önal,False,Sezen Cumhur Önal,False
+"<Unknown>/Fulgencio, Cuauhtemoc Mito",Fulgencio/Cuauhtemoc Mito,Cuauhtemoc Mito Fulgencio,False,Cuauhtemoc Mito/Fulgencio,False,<Unknown>/Cuauhtemoc Mito Fulgencio,False
+"Tom Lee Bardwell Jr, Oliver Larsson & Ian Viitala Jacobsen",Tom Lee Bardwell Jr/Oliver Larsson/Ian Viitala Jacobsen,"Tom Lee Bardwell Jr, Oliver Larsson/Ian Viitala Jacobsen",False,Tom Lee Bardwell Jr/Oliver Larsson/Ian Viitala Jacobsen,True,Oliver Larsson Tom Lee Bardwell Jr/Ian Viitala Jacobsen,False
+Danny Wong,Danny Wong,Danny Wong,True,Danny Wong,True,Danny Wong,True
+Shamir/Nick Sylvester,Shamir/Nick Sylvester,Shamir/Nick Sylvester,True,Shamir/Nick Sylvester,True,Shamir/Nick Sylvester,True
+John James Iadevaio & Timothy William Curtin,John James Iadevaio/Timothy William Curtin,John James Iadevaio/Timothy William Curtin,True,John James Iadevaio/John James/Timothy William Curtin,False,John James Iadevaio/Timothy William Curtin,True
+"Tee Grizzley,Skilla Baby,JT,Yung Miami",Tee Grizzley/Skilla Baby/JT/Yung Miami,"Tee Grizzley,Skilla Baby,JT,Yung Miami",False,Yung Miami/Skilla Baby/Tee Grizzley,False,"Skilla Baby,JT,Yung Miami Tee Grizzley",False
+Sasha Sharipov,Sasha Sharipov,Sasha Sharipov,True,Sasha Sharipov,True,Sasha Sharipov,True
+Benito Rodriguez,Benito Rodriguez,Benito Rodriguez,True,Benito Rodriguez,True,Benito Rodriguez,True
+Gaetano Donizetti,Gaetano Donizetti,Gaetano Donizetti,True,Gaetano Donizetti,True,Gaetano Donizetti,True
+CA CROSBY MARTIN/CA DEWS ELLIS D JR/CA MARCH SHARRON L/CA MORRIS ALAN COREY/PA JUDGE & JURY PRODUCTIONS,CROSBY MARTIN/DEWS ELLIS D JR/MARCH SHARRON L/MORRIS ALAN COREY/ JUDGE /JURY PRODUCTIONS,CA CROSBY MARTIN/CA DEWS ELLIS D JR/CA MARCH SHARRON L/CA MORRIS ALAN COREY/PA JUDGE/JURY PRODUCTIONS,False,CROSBY MARTIN/CA DEWS ELLIS D JR/CA MARCH SHARRON L/ALAN COREY/PA JUDGE/JURY PRODUCTIONS,False,CA CROSBY MARTIN/CA DEWS ELLIS D JR/CA MARCH SHARRON L/CA MORRIS ALAN COREY/PA JUDGE/JURY PRODUCTIONS,False
+Jimmy Lewis,Jimmy Lewis,Jimmy Lewis,True,Jimmy Lewis,True,Jimmy Lewis,True
+Satoshi Iwamizu,Satoshi Iwamizu,Satoshi Iwamizu,True,Satoshi Iwamizu,True,Satoshi Iwamizu,True
+"Milly Quezada,Antony Santos",Milly Quezada/Antony Santos,"Milly Quezada,Antony Santos",False,Antony Santos/Milly Quezada,False,Milly Quezada/Antony Santos,True
+Chitsanupong Lex,Chitsanupong Lex,Chitsanupong Lex,True,Chitsanupong Lex,True,Chitsanupong Lex,True
+Richard Wagner,Richard Wagner,Richard Wagner,True,Richard Wagner,True,Richard Wagner,True
+Ba San Yao A Pu,Ba San Yao A Pu,Ba San Yao A Pu,True,Ba San Yao A Pu,True,Ba San Yao A Pu,True
+BASEMINT/Yasushi Akimoto,BASEMINT/Yasushi Akimoto,BASEMINT/Yasushi Akimoto,True,Yasushi Akimoto,False,Yasushi Akimoto,False
+Dmitriy Malikov,Dmitriy Malikov,Dmitriy Malikov,True,Dmitriy Malikov,True,Dmitriy Malikov,True
+"RADO,RADO,RADO,JEON GOON,RADO,FLYT,FLYT,JEON GOON",/ / JEON GOON /FLYT JEON GOON,,False,FLYT,False,"RADO,RADO,JEON GOON,RADO,FLYT,FLYT,JEON GOON RADO",False
+Кулаков Олег,,Кулаков Олег,False,Кулаков Олег,False,Кулаков Олег,False
+"Tee Grizzley,Skilla Baby,Chopsquad DJ",Tee Grizzley/Skilla Baby/Chopsquad DJ,"Tee Grizzley,Skilla Baby,Chopsquad DJ",False,Tee Grizzley/Ski,False,"Skilla Baby,Chopsquad DJ Tee Grizzley",False
+Kirill Ruslanovich Timoshenko,Kirill Ruslanovich Timoshenko,Kirill Ruslanovich Timoshenko,True,Kirill Ruslanovich Timoshenko/Kirill Ruslanovich,False,Kirill Ruslanovich Timoshenko,True
+Amanda Fagan/Grace Thygeson,Amanda Fagan/Grace Thygeson,Amanda Fagan/Grace Thygeson,True,Amanda Fagan/Grace Thygeson,True,Amanda Fagan/Grace Thygeson,True
+Lucien Deiss/María Pilar de la Figuera López,Lucien Deiss,Lucien Deiss/María Pilar de la Figuera López,False,Lucien Deiss/Figuera López/María Pilar de la/María Pilar de la Figuera López,False,Lucien Deiss/María Pilar de la Figuera López,False
+"Sinead Harnett, Kathleen Brien & Ross, James",Sinead Harnett/Kathleen Brien/Ross/James,"Sinead Harnett, Kathleen Brien",False,Sinead Harnett/Kathleen Brien/James/Ross,False,Sinead Harnett/Kathleen Brien/James Ross,False
+鈴木研一/和嶋慎治,,鈴木研一/和嶋慎治,False,鈴木研一/和嶋慎治,False,鈴木研一/和嶋慎治,False
+ISIAH M FIELDS & candace turner,ISIAH M FIELDS/candace turner,ISIAH M FIELDS/candace turner,True,ISIAH M FIELDS/candace turner,True,ISIAH M FIELDS/candace turner,True
+Fernando Borrego Linares,Fernando Borrego Linares,Fernando Borrego Linares,True,Fernando Borrego Linares,True,Fernando Borrego Linares,True
+John Easdale,John Easdale,John Easdale,True,John Easdale,True,John Easdale,True
+Bishop/Nowels/Joyce/Shirakbari,Bishop/Nowels/Joyce/Shirakbari,Bishop/Nowels/Joyce/Shirakbari,True,Bishop/Nowels/Joyce/Shirakbari,True,Bishop/Nowels/Joyce/Shirakbari,True
+"Songs of Universal, INC",,,True,,True,,True
+Tati Zaqui/Negro Dub/C.R.O,Tati Zaqui/Negro Dub/C.R.O,Tati Zaqui/Negro Dub,False,Tati Zaqui/Negro Dub,False,Tati Zaqui/Negro Dub/C.R.O,True
+"<Unknown>/Roth, Andrew",Roth/Andrew,,False,Andrew/Roth,False,Andrew Roth,False
+Back on Track Records,,Back on Track Records,False,Back on Track Records,False,Back on Track Records,False
+Cam’ron,Cam’ron,,False,,False,Cam’ron,True
+Jessie Clay,Jessie Clay,Jessie Clay,True,Jessie Clay,True,Jessie Clay,True
+Salomon Salil Lira,Salomon Salil Lira,Salomon Salil Lira,True,Salomon Salil Lira,True,Salomon Salil Lira,True
+Hoagy Carmichael/Stuart Gorrell,Hoagy Carmichael/Stuart Gorrell,Hoagy Carmichael/Stuart Gorrell,True,Hoagy Carmichael/Stuart Gorrell,True,Hoagy Carmichael/Stuart Gorrell,True
+Pritam/Javed Akhtar,Pritam/Javed Akhtar,Pritam/Javed Akhtar,True,Pritam/Javed Akhtar,True,Pritam/Javed Akhtar,True
+Julius James de Belen/Kio Priest,Julius James de Belen,Julius James de Belen/Kio Priest,False,Julius James de Belen/Kio Priest,False,Julius James de Belen/Kio Priest,False
+Álvaro Carillo,Álvaro Carillo,Álvaro Carillo,True,Álvaro Carillo,True,Álvaro Carillo,True
+Tony Grace/Rob DeBoer,Tony Grace/Rob DeBoer,Tony Grace/Rob DeBoer,True,Tony Grace/Rob DeBoer,True,Tony Grace/Rob DeBoer,True
+Ольга Пулатова,,Ольга Пулатова,False,Ольга Пулатова,False,Ольга Пулатова,False
+UNKNOWN WRITER,,,True,,True,,True
+,,,True,,True,,True
+Tia Sillers/Mark D. Sanders,Tia Sillers/Mark D. Sanders,Tia Sillers/Mark D. Sanders,True,Tia Sillers/Mark D. Sanders/Sanders/Mark D,False,Tia Sillers/Mark D. Sanders,True
+Chris Aylmer/Paul Samson/Bruce Dickinson/Thunderstick,Chris Aylmer/Paul Samson/Bruce Dickinson/Thunderstick,Chris Aylmer/Paul Samson/Bruce Dickinson/Thunderstick,True,Chris Aylmer/Paul Samson/Bruce Dickinson/Thunderstick,True,Chris Aylmer/Paul Samson/Bruce Dickinson/Thunderstick,True
+Charlie Puth/Jacob Kasher,Charlie Puth/Jacob Kasher,Charlie Puth/Jacob Kasher,True,Charlie Puth/Jacob Kasher,True,Charlie Puth/Jacob Kasher,True
+"The Alchemist,Curren$y",The Alchemist/Curren$y,"The Alchemist,Curren$y",False,,False,,False
+Nikolay Kirimeli,Nikolay Kirimeli,Nikolay Kirimeli,True,Nikolay Kirimeli,True,Nikolay Kirimeli,True
+Stephan Remmler/Gert Krawinkel,,Stephan Remmler/Gert Krawinkel,False,Stephan Remmler/Gert Krawinkel,False,Stephan Remmler/Gert Krawinkel,False
+Henry Desmarest,Henry Desmarest,Henry Desmarest,True,Henry Desmarest,True,Henry Desmarest,True
+Gwenifer Raymond,Gwenifer Raymond,Gwenifer Raymond,True,Gwenifer Raymond,True,Gwenifer Raymond,True
+"MUSIKVERLAG HANS SIKORSKI (GMBH & CO.)/PAERT, ARVO/obo GEMA",PAERT/ARVO,,False,PAERT,False,MUSIKVERLAG HANS SIKORSKI (GMBH/CO.)/ARVO PAERT,False
+Lui Melendez & Reynaldo Hernandez,Lui Melendez/Reynaldo Hernandez,Lui Melendez/Reynaldo Hernandez,True,Lui Melendez/Reynaldo Hernandez,True,Lui Melendez/Reynaldo Hernandez,True
+A. Pastora/F. Galindo,A. Pastora/F. Galindo,A. Pastora/F. Galindo,True,A. Pastora/F. Galindo,True,A. Pastora/F. Galindo,True
+"Tiakola,Bné (FRA),HK La Paille,Djens",Tiakola/Bné (FRA)/HK La Paille/Djens,,False,La Paille/Bné/HK La Paille FRA)/Tiakola,False,,False
+Batakrishna Dey/Sudhin Dasgupta,Batakrishna Dey/Sudhin Dasgupta,Batakrishna Dey/Sudhin Dasgupta,True,Batakrishna Dey/Sudhin Dasgupta,True,Batakrishna Dey/Sudhin Dasgupta,True
+Fred Gaisberg/Frédéric Chopin,Fred Gaisberg/Frédéric Chopin,Fred Gaisberg/Frédéric Chopin,True,Fred Gaisberg/Frédéric Chopin,True,Fred Gaisberg/Frédéric Chopin,True
+Jaeden Roseborough & PYRXCITER,Jaeden Roseborough/PYRXCITER,Jaeden Roseborough/PYRXCITER,True,Jaeden Roseborough/PYRXCITER,True,Jaeden Roseborough/PYRXCITER,True
+Nova Rockafeller,Nova Rockafeller,Nova Rockafeller,True,Nova Rockafeller,True,Nova Rockafeller,True
+John Cannon,John Cannon,John Cannon,True,John Cannon,True,John Cannon,True
+"<Unknown>/Kearney, Daniel Bernard",,Daniel Bernard Kearney,False,Daniel Bernard/Kearney,False,Daniel Bernard Kearney,False
+"<Unknown>/Smiley, Billy",Smiley/Billy,,False,Billy/Smiley,False,Billy Smiley,False
+Карпов Ярослав Максимович,,Карпов Ярослав Максимович,False,##в М,False,Карпов Ярослав Максимович,False
+Prince Sole,Prince Sole,Prince Sole,True,,False,Prince Sole,True
+Thomas Martijn Bard/Lorena Wolf/Myrte Driesenaar,Thomas Martijn Bard/Lorena Wolf/Myrte Driesenaar,Thomas Martijn Bard/Lorena Wolf/Myrte Driesenaar,True,Thomas Martijn Bard/Lorena Wolf/Myrte Driesenaar,True,Thomas Martijn Bard/Lorena Wolf/Myrte Driesenaar,True
+Billie Ray Fingers/Dylan Thomas Price/Bruce Fingers,Billie Ray Fingers/Dylan Thomas Price/Bruce Fingers,Billie Ray Fingers/Dylan Thomas Price/Bruce Fingers,True,Billie Ray Fingers/Dylan Thomas Price/Bruce Fingers,True,Billie Ray Fingers/Dylan Thomas Price/Bruce Fingers,True
+Brad Roberts,Brad Roberts,Brad Roberts,True,Brad Roberts,True,Brad Roberts,True
+Claude Debussy,Claude Debussy,Claude Debussy,True,Claude Debussy,True,Claude Debussy,True
+Gurvan Nantel/Amir Haddad/Assaf Tzrouya,Gurvan Nantel/Amir Haddad,Gurvan Nantel/Amir Haddad/Assaf Tzrouya,False,Gurvan Nantel/Amir Haddad/Assaf Tzrouya,False,Gurvan Nantel/Amir Haddad/Assaf Tzrouya,False
+Baby Ru,Baby Ru,Baby Ru,True,Baby Ru,True,Baby Ru,True
+Justin Hayward,Justin Hayward,Justin Hayward,True,Justin Hayward,True,Justin Hayward,True
+Abshari Afghani,Abshari Afghani,Abshari Afghani,True,Abshari/Abshari Afghani,False,Abshari Afghani,True
+Victor Ortiz/Mike Marsicano,Victor Ortiz/Mike Marsicano,Victor Ortiz/Mike Marsicano,True,Victor Ortiz/Mike Marsicano,True,Victor Ortiz/Mike Marsicano,True
+Kodak Black,Kodak Black,Kodak Black,True,Kodak Black,True,Kodak Black,True
+Casey Hizer,Casey Hizer,Casey Hizer,True,Casey Hizer,True,Casey Hizer,True
+"<Unknown>/Trent, Jonathan",Trent/Jonathan,,False,Jonathan/Trent,False,Jonathan Trent,False
+Dagirov Dagir,Dagirov Dagir,Dagirov Dagir,True,Dagirov Dagir,True,Dagirov Dagir,True
+Emory Gordy/Dennis Linde,Emory Gordy/Dennis Linde,Emory Gordy/Dennis Linde,True,Emory Gordy/Dennis Linde,True,Emory Gordy/Dennis Linde,True
+Johnnie Guilber/Zakk Cash/Julian Comeau,Johnnie Guilber/Zakk Cash/Julian Comeau,Johnnie Guilber/Zakk Cash/Julian Comeau,True,Johnnie Guilber/Zakk Cash/Julian Comeau,True,Johnnie Guilber/Zakk Cash/Julian Comeau,True
+Q luv,Q luv,Q luv,True,Q luv,True,Q luv,True
+"MIKE (USA),Sideshow,The Alchemist",MIKE/Sideshow/The Alchemist,,False,,False,,False
+Nacho Cano,Nacho Cano,Nacho Cano,True,Nacho Cano,True,Nacho Cano,True
+Earl Klugh/Bob James,Earl Klugh/Bob James,Earl Klugh/Bob James,True,Earl Klugh/Bob James,True,Earl Klugh/Bob James,True
+Dan Hylander,Dan Hylander,Dan Hylander,True,Dan Hylander,True,Dan Hylander,True
+امجد حمزه & هدي عربي,,امجد حمزه/هدي عربي,False,امجد حمزه/هدي عربي,False,امجد حمزه/هدي عربي,False
+Jesús María Corman/Mikel Erentxun,,Jesús María Corman/Mikel Erentxun,False,Jesús María Corman/##ús María Corman/Mikel Erentxun,False,Jesús María Corman/Mikel Erentxun,False
+Timoy Jones & Yanique Barrett,Timoy Jones/Yanique Barrett,Timoy Jones/Yanique Barrett,True,Timoy Jones/Yanique Barrett,True,Timoy Jones/Yanique Barrett,True
+DOMINIO PUBLICO/HARRIOT C/HOPKINSON SIMON RICHARD,,DOMINIO PUBLICO/HARRIOT C/HOPKINSON SIMON RICHARD,False,DOMINIO PUBLICO/HARRIOT C/HOPKINSON SIMON RICHARD,False,DOMINIO PUBLICO/HARRIOT C/HOPKINSON SIMON RICHARD,False
+Akira Ifukube,Akira Ifukube,Akira Ifukube,True,Akira Ifukube,True,Akira Ifukube,True
+Ini Kamoze/Sly Dunbar/Robbie Shakespeare,Ini Kamoze/Sly Dunbar/Robbie Shakespeare,Ini Kamoze/Sly Dunbar/Robbie Shakespeare,True,Ini Kamoze/Sly Dunbar/Dunbar/Robbie Shakespeare,False,Ini Kamoze/Sly Dunbar/Robbie Shakespeare,True
+Phạm Đăng Khương,Phạm Đăng Khương,Phạm Đăng Khương,True,Phạm Đăng Khương,True,Phạm Đăng Khương,True
+Robert Din Barbulesti,Robert Din Barbulesti,Robert Din Barbulesti,True,Robert Din Barbulesti,True,Robert Din Barbulesti,True
+Yeasin Hossain Neru & Mehedi Hasan Limon,Yeasin Hossain Neru/Mehedi Hasan Limon,Yeasin Hossain Neru/Mehedi Hasan Limon,True,Hossain Neru/Yeasin Hossain Neru/Mehedi Hasan Limon,False,Yeasin Hossain Neru/Mehedi Hasan Limon,True
+Irshad Kamil/Vishal-Shekhar,Irshad Kamil/Vishal-Shekhar,Irshad Kamil,False,Irshad Kamil/Vishal-Shekhar/Vishal - Shekhar,False,Irshad Kamil/Vishal-Shekhar,True
+Tyvel Dixon,Tyvel Dixon,Tyvel Dixon,True,Dixon/Tyvel Dixon,False,Tyvel Dixon,True
+Anonymous,Anonymous,Anonymous,True,Anonymous,True,Anonymous,True
+Steve Miller,Steve Miller,Steve Miller,True,Steve Miller,True,Steve Miller,True
+"RMC Mike,Young King,GrindHard E,Rio Da Yung OG",RMC Mike/Young King/GrindHard E/Rio Da Yung OG,"RMC Mike,Young King,GrindHard E,Rio Da Yung OG",False,Rio Da Yung OG/Young King/RMC Mike/Mike,False,"Young King,GrindHard E,Rio Da Yung OG RMC Mike",False
+Tim Rice/John Cameron/Nigel Wright/Andrew Lloyd Webber,Tim Rice/John Cameron/Nigel Wright/Andrew Lloyd Webber,Tim Rice/John Cameron/Nigel Wright/Andrew Lloyd Webber,True,Tim Rice/John Cameron/Nigel Wright/Andrew Lloyd Webber,True,Tim Rice/John Cameron/Nigel Wright/Andrew Lloyd Webber,True
+Avraham Fried & Various Composers,Avraham Fried/ Various Composers,Avraham Fried/Various Composers,False,Avraham Fried/Various Composers,False,Avraham Fried/Various Composers,False
+Sameer/Nadeem-Shravan,Sameer/Nadeem-Shravan,Sameer,False,Sameer/Nadeem - S/Nadeem-Shravan,False,Sameer/Nadeem-Shravan,True
+Joe Brook,Joe Brook,Joe Brook,True,Joe Brook,True,Joe Brook,True
+Billie Ray Fingers/Bruce Fingers/Andrew James Christie,Billie Ray Fingers/Bruce Fingers/Andrew James Christie,Billie Ray Fingers/Bruce Fingers/Andrew James Christie,True,Billie Ray Fingers/Bruce Fingers/Andrew James Christie,True,Billie Ray Fingers/Bruce Fingers/Andrew James Christie,True
+JEFFREY ETHAN CAMPBELL/ WRITER UNKNOWN,JEFFREY ETHAN CAMPBELL,JEFFREY ETHAN CAMPBELL/WRITER UNKNOWN,False,JEFFREY ETHAN CAMPBELL/WRITER UNKNOWN,False,JEFFREY ETHAN CAMPBELL/WRITER UNKNOWN,False
+Future/Southside,Future/Southside,Future/Southside,True,Future/Southside,True,Future/Southside,True
+Eric Xavier claros,Eric Xavier claros,Eric Xavier claros,True,Eric Xavier claros,True,Eric Xavier claros,True
+Nik Hamedi ,,Nik Hamedi,False,Nik Hamedi,False,Nik Hamedi,False
+A GILMORE ROBERT B ROB/CA PLOEGMAKERS MARTINUS A THIJS/PA ADARO & ROB GEE,GILMORE/ROBERT/B/ROB/C/PLOEGMAKERS/MARTINUS/THIJS/P/ADARO/&/ROB/GEE,A GILMORE ROBERT B ROB/CA PLOEGMAKERS MARTINUS A THIJS/PA ADARO/ROB GEE,False,GILMORE ROBERT B ROB/CA PLOEGMAKERS MARTINUS A THIJS/PA ADARO/ROB GEE,False,A GILMORE ROBERT B ROB/CA PLOEGMAKERS MARTINUS A THIJS/PA ADARO/ROB GEE,False
+Isaac Hall,Isaac Hall,Isaac Hall,True,Isaac Hall,True,Isaac Hall,True
+"<Unknown>/Malloy, Mitch Harry",Malloy/Mitch Harry,Mitch Harry Malloy,False,Malloy/Mitch Harry,True,<Unknown>/Mitch Harry Malloy,False
+CA MAZUR FABIAN/PA FABIAN MAZUR & UNKWN,FABIAN MAZUR,CA MAZUR FABIAN/PA FABIAN MAZUR/UNKWN,False,MAZUR FABIAN/FABIAN MAZUR/UNKWN,False,CA MAZUR FABIAN/PA FABIAN MAZUR/UNKWN,False
+Peach Weber/Victor Pelli,Peach Weber/Victor Pelli,Peach Weber/Victor Pelli,True,Peach Weber/Victor Pelli,True,Peach Weber/Victor Pelli,True
+Edson Zuñiga,Edson Zuñiga,Edson Zuñiga,True,Edson Zuñiga,True,Edson Zuñiga,True
+Ronnie Wilkins/John Hurley,Ronnie Wilkins/John Hurley,Ronnie Wilkins/John Hurley,True,Ronnie Wilkins/John Hurley,True,Ronnie Wilkins/John Hurley,True
+StanWill,StanWill,StanWill,True,StanWill,True,StanWill,True
+Curtis Mayfield/Dino Fekaris,Curtis Mayfield/Dino Fekaris,Curtis Mayfield/Dino Fekaris,True,Curtis Mayfield/Dino Fekaris,True,Curtis Mayfield/Dino Fekaris,True
+CA JACOBSEN BIBBI/CA JACOBSEN STEFFEN/CA JOERGENSEN HENRIK SKRIVER/PA BIBBI & SNIF,JACOBSEN/BIBBI/JACOBSEN/STEFFEN/JOERGENSEN/HENRIK/SKRIVER/PA/BIBBI/&/SNIF,CA JACOBSEN BIBBI/CA JACOBSEN STEFFEN/CA JOERGENSEN HENRIK SKRIVER/PA BIBBI/SNIF,False,CA JACOBSEN BIBBI/JACOBSEN STEFFEN/CA JOERGENSEN HENRIK SKRIVER/PA BIBBI/SNIF,False,CA JACOBSEN BIBBI/CA JACOBSEN STEFFEN/CA JOERGENSEN HENRIK SKRIVER/PA BIBBI/SNIF,False
+"<Unknown>/Tuvman, Paul",Tuvman/Paul,,False,Tuvman/Paul,True,Paul Tuvman,False
+Nellie McKay,Nellie McKay,Nellie McKay,True,Nellie McKay,True,Nellie McKay,True
+孫偉明/潘偉源,,孫偉明/潘偉源,False,孫偉明/潘偉源,False,孫偉明/潘偉源,False
+"Chip Whitesides, Jason Beam, James Ford, Brad Sellers & Kelly Wallace",Chip Whitesides/Jason Beam/James Ford/Brad Sellers/ Kelly Wallace,"Chip Whitesides, Jason Beam, James Ford, Brad Sellers/Kelly Wallace",False,Chip Whitesides/Jason Beam/Brad Sellers/James Ford/Kelly Wallace,False,"Jason Beam, James Ford, Brad Sellers Chip Whitesides/Kelly Wallace",False
+김우근,,김우근,False,김우근,False,김우근,False
+藤江潤士,,藤江潤士,False,藤江潤士,False,藤江潤士,False
+Victor Daniel Federico Guerrero Espinoza & Dante Edu Espinosa Sanchez,Victor Daniel Federico Guerrero Espinoza/Dante Edu Espinosa Sanchez,Victor Daniel Federico Guerrero Espinoza/Dante Edu Espinosa Sanchez,True,Victor Daniel Federico Guerrero Espinoza/Dante Edu Espinosa Sanchez,True,Victor Daniel Federico Guerrero Espinoza/Dante Edu Espinosa Sanchez,True
+Salaam Remi/Jazmine Sullivan,Salaam Remi/Jazmine Sullivan,Salaam Remi/Jazmine Sullivan,True,Jazmine Sullivan,False,Salaam Remi/Jazmine Sullivan,True
+Curren$y,Curren$y,,False,,False,Curren$y,True
+Jobete Music Co Inc,Jobete Music Co Inc,,False,,False,,False
