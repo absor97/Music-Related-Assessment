@@ -56,7 +56,7 @@ Clean: Mike Hoyer/JERRY CHESNUT
 ### Quick Setup
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone https://github.com/absor97/Music-Related-Assessment
 cd "Music-Related-Assessment"
 
 # Install all dependencies
